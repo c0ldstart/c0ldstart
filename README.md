@@ -9,7 +9,7 @@ I love tinkering with systems, writing code, messing with ml, playing counter st
 
 **ECE Engineer** and **Systems Programmer** 
 
-**authoring** @[mopper](https://github.com/c0ldstart/mopper)   
+**authoring** @[mopper](https://github.com/c0ldstart/mopper) @[repeatscan](https://github.com/c0ldstart/repeatscan)
 
 
 
