@@ -10,7 +10,7 @@ I love tinkering with systems, writing code, experimenting with ML, playing coun
 
 #
 
-### From the terminal
+#### My Working Directory
 
 ```text
 /projects
