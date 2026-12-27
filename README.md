@@ -2,7 +2,7 @@
   <img src="./headernew.png" width="70%" />
 </p>
 
-#### Hii, I'm **MUSAB** 👾
+### Hii, I'm **MUSAB** 👾
 
 I love tinkering with systems, writing code, experimenting with ML, playing counter strike all day, and listening to way too much music
 
