@@ -2,10 +2,9 @@
   <img src="./headernew.png" width="80%" />
 </p>
 
-### Hey, I'm MUSAB 👾
+#### Hii, I'm **MUSAB** 👾
 
-I love tinkering with systems, making ai code, messing with ml, playing counter strike all day, and listening to too much music.
-
+I love tinkering with systems, writing code, experimenting with ML, playing counter strike all day, and listening to way too much music
 
 **ECE Engineer** and **Systems Programmer** 
 
