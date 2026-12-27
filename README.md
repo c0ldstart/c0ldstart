@@ -8,11 +8,21 @@ I love tinkering with systems, writing code, experimenting with ML, playing coun
 
 **ECE Engineer** and **Systems Programmer** 
 
+#
 
+### From the terminal
 
+```text
+~/projects
+├── mopper          sweeping up dead code
+├── greenlie        checking if your tests actually ran
+├── circuit-escape  fixing circuits to escape rooms
+└── pixelplanet     generating tiny worlds
+```
 
+[Explore my repositories →](https://github.com/c0ldstart?tab=repositories)
 
-
+#
  
 <p align="left">
   <img src="./ece-svg.svg" alt="ECE Engineer" width="350" />&nbsp;
