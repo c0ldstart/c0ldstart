@@ -13,14 +13,14 @@ I love tinkering with systems, writing code, experimenting with ML, playing coun
 ### From the terminal
 
 ```text
-~/projects
-├── mopper          sweeping up dead code
-├── greenlie        checking if your tests actually ran
-├── circuit-escape  fixing circuits to escape rooms
-└── pixelplanet     generating tiny worlds
+/projects
+├── pitwall         f1 telemetry and race analysis workstation
+├── mopper          agentic ai skill that sweeps up dead code
+├── greenlie        cli that checks if your tests actually ran
+└── mindlink        Second brain for collecting ideas and linking them
 ```
 
-[Explore my repositories →](https://github.com/c0ldstart?tab=repositories)
+[See What I've Built](https://github.com/c0ldstart?tab=repositories)
 
 #
  
