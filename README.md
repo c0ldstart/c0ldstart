@@ -17,7 +17,7 @@ I love tinkering with systems, writing code, experimenting with ML, playing coun
 ├── pitwall         f1 telemetry and race analysis workstation
 ├── mopper          agentic ai skill that sweeps up dead code
 ├── greenlie        cli that checks if your tests actually ran
-└── mindlink        Second brain for collecting ideas and linking them
+└── mindlink        second brain for collecting ideas and linking them
 ```
 
 
