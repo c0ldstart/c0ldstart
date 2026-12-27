@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./headernew.png" width="60%" />
+  <img src="./headernew.png" width="70%" />
 </p>
 
 #### Hii, I'm **MUSAB** 👾
