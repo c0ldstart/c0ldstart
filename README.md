@@ -26,12 +26,12 @@ I love tinkering with systems, writing code, experimenting with ML, playing coun
 #
  
 <p align="left">
-  <img src="./ece-svg.svg" alt="ECE Engineer" width="350" />&nbsp;
-  <img src="./caffinenew-svg.svg" alt="Caffeine to Code" width="350" /><br>
-  <img src="./claude-review.svg" alt="Building Synap" width="350" />&nbsp;
-  <img src="./compiles-svg.svg" alt="Compiles" width="350" /><br>
-  <img src="./new-svg.svg" alt="I Live In The Terminal" width="350" />&nbsp;
-  <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="350" />
+  <img src="./ece-svg.svg" alt="ECE Engineer" width="300" />&nbsp;
+  <img src="./caffinenew-svg.svg" alt="Caffeine to Code" width="300" /><br>
+  <img src="./claude-review.svg" alt="Building Synap" width="300" />&nbsp;
+  <img src="./compiles-svg.svg" alt="Compiles" width="300" /><br>
+  <img src="./new-svg.svg" alt="I Live In The Terminal" width="300" />&nbsp;
+  <img src="./127.0.01svg.svg" alt="There's No Place Like 127.0.0.1" width="300" />
 </p>
 
 <p align="center">
